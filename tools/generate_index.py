@@ -121,6 +121,7 @@ def main():
             <a href="about.html">About</a>
             <a href="events.html">Events</a>
             <a href="studio.html">Studio</a>
+            <a href="https://noten.geisburgrecords.com/">Noten</a>
             <a href="newsletter.html">Newsletter</a>
         </nav>
     </header>
